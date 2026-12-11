@@ -22,7 +22,7 @@ Install dependencies, then start the Vite dev server from the project folder. Us
 
 ## Affiliate links
 
-PlayBit classroom, PlayBit bots, Lucid and Bulenox are labelled as affiliate links. Lucid and Bulenox codes are `DEGENIUS`. The site does not claim Lucid auto-applies a code or a percent off. PlayBit bots are not described as a path to prop-firm payouts.
+PlayBit classroom, PlayBit bots, Lucid, Bulenox and Vest Markets are labelled as affiliate links. Lucid and Bulenox codes are `DEGENIUS`. The Vest Markets code is `SEDEGENIUSLIQUIDITY`. The site does not claim a code auto-applies or that it unlocks a specific percent off. PlayBit bots are not described as a path to prop-firm payouts.
 
 ## Out of scope
 
