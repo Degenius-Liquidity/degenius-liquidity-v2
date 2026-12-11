@@ -285,6 +285,7 @@ Planned sections:
 Important services and organisations currently mentioned:
 
 - Lucid
+- Vest Markets
 - Topstep
 - Tradeify
 - Apex

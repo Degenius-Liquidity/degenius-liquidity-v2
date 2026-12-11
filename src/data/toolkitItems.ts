@@ -47,6 +47,18 @@ export const toolkitItems: ToolkitItem[] = [
     affiliateCode: site.bulenox.code,
   },
   {
+    id: 'vest-markets',
+    name: 'Vest Markets',
+    category: 'Prop Firms',
+    useCase: 'Vest Capital prop firm. Funded accounts across stocks, indices, commodities, FX and crypto. Code SEDEGENIUSLIQUIDITY.',
+    whyUseful: 'A comparison point when the account covers more than index futures and you still want to read the rulebook before you pay.',
+    whoItSuits: 'Traders who already have a process and will treat a multi-asset firm as a different product from an NQ evaluation.',
+    honestNote: 'These are Vest Markets accounts, not a CME futures evaluation. Rules, payouts and fees change. Read the current terms on Vest Markets before you pay. The referral code is SEDEGENIUSLIQUIDITY if checkout asks for one. This site does not claim the code auto-applies or that it unlocks a specific percent off.',
+    url: site.vestMarkets.url,
+    isAffiliate: true,
+    affiliateCode: site.vestMarkets.code,
+  },
+  {
     id: 'topstep',
     name: 'Topstep',
     category: 'Prop Firms',

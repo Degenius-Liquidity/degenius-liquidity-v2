@@ -30,6 +30,12 @@ export const site = {
     code: 'DEGENIUS',
     affiliate: true,
   },
+  vestMarkets: {
+    name: 'Vest Markets',
+    url: 'https://next.vestmarkets.com/r/sedegeniusliquidity',
+    code: 'SEDEGENIUSLIQUIDITY',
+    affiliate: true,
+  },
 } as const
 
 export const journalFormUrl: string = 'https://docs.google.com/forms/d/e/1FAIpQLSca_Es7hk45MALYlLNxnhen6S49FEFT4aEFjyp3ocQ7uvplVg/viewform'
